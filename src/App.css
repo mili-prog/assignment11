@@ -1,0 +1,33 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Roboto", Arial, sans-serif;
+  background-color: #F4F6FA;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.MuiCard-root {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.MuiCard-root:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.09);
+}
+
+.MuiTableCell-root {
+  white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+  .MuiTableContainer-root {
+    overflow-x: auto;
+  }
+}
